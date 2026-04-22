@@ -1,0 +1,8 @@
+{
+  "name": "safe-git-operations",
+  "description": "Operational-safety supplement to general git-workflow skills. Prevents common pitfalls: reset without state check, catchall staging of build artifacts, gitignore trial-and-error debugging, and per-file iteration when bulk operations suffice.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Kjetil Geirbo"
+  }
+}
